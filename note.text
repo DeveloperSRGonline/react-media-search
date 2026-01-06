@@ -1,0 +1,3 @@
+api folder  ke andar media ki api ko fetch karne ka code rahega
+jo hum search karne ke baad ko collection dekh raha hai vo searchSlice ke andar aa jayega 
+and jab mein un elements ko save karta hu toh unko local storage mein save karne ke liye uska collectionSlice banana padega
